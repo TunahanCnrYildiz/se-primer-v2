@@ -6,7 +6,7 @@
 |---|---|
 | ▶️ **Uygulama** (telefonda aç, giriş gerekmez) | https://se-primer-v2.ai.studio |
 | 🤗 **Model v2.1.1** (Hugging Face, commit'e sabit) | https://huggingface.co/TunahanCnr/se-primer-v2/tree/37e4ea00f12003733abb01bdf9d0e020b7c1977a |
-| 🎬 **Demo videosu** (73 sn) | https://drive.google.com/file/d/10N0jPqHg_A91hXJmHYxBhaEqllDIGC6B/view · repoda: [demo-video/demo.cy.js.mp4](demo-video/demo.cy.js.mp4). Yayındaki uygulamada, Cypress'in oynattığı iki oyuncu profili, aynı sahnede (Karar 2): tutor'a danışan oyuncuya model `p = 0.155` verir ve dokunmaz; danışmadan hızla B seçen oyuncuya `p = 0.800` verir, sayaç kalkar, "dur ve düşün" kartı çıkar ([demo-p.json](demo-video/demo-p.json)) |
+| 🎬 **Demo videosu** (73 sn) | https://youtu.be/Yud9AB3g33Y · repoda: [demo-video/demo.cy.js.mp4](demo-video/demo.cy.js.mp4). Yayındaki uygulamada, Cypress'in oynattığı iki oyuncu profili, aynı sahnede (Karar 2): tutor'a danışan oyuncuya model `p = 0.155` verir ve dokunmaz; danışmadan hızla B seçen oyuncuya `p = 0.800` verir, sayaç kalkar, "dur ve düşün" kartı çıkar ([demo-p.json](demo-video/demo-p.json)) |
 | 📦 **Sürüm notları, dağıtım kararı, geri alma** | [RELEASE.md](RELEASE.md) |
 | 🖥️ **Sunucu tüketicisi** (bonus) | https://se-primer-v2-api.onrender.com (`POST /predict`; ücretsiz plan, ilk istekte uyanması sürebilir) |
 
